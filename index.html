@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>السيرة الذاتية</title>
+    <style>
+        body {
+            font-family: "Cairo", sans-serif;
+            margin: 0;
+            background: #f4fbff;
+        }
+
+        .header {
+            background: #37B4DB;
+            color: white;
+            padding: 35px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .header p {
+            margin: 6px 0 0;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2.section {
+            font-size: 20px;
+            margin-bottom: 10px;
+            border-right: 4px solid #37B4DB;
+            padding-right: 10px;
+            color: #1f6d82;
+        }
+
+        .profile-row {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .photo-box {
+            width: 160px;
+            height: 160px;
+            border: 3px solid #37B4DB;
+            border-radius: 10px;
+            background: #e8f8ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #37B4DB;
+            font-size: 14px;
+            text-align: center;
+        }
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            border-radius: 10px;
+        }
+
+        p, li {
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .contact p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+        }
+
+        .icon {
+            width: 19px;
+        }
+
+        .tags span {
+            background: #eaf9ff;
+            border: 1px solid #37B4DB;
+            color: #1d8aad;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin: 4px;
+            display: inline-block;
+        }
+
+        @media (max-width: 700px) {
+            .profile-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>محمد ماجد عمر العمودي </h1>
+    <p> طالب جامعي - تخصص تقنية المعلومات</p>
+</div>
+
+<div class="container">
+
+    <div class="profile-row">
+
+        <div class="photo-box">
+            <img src="photo.png" alt="الصورة الشخصية" class="profile-img">
+        </div>
+
+        <div class="contact">
+            <h2 class="section">معلومات الاتصال</h2>
+
+            <p>
+                <img class="icon" src="https://cdn-icons-png.flaticon.com/512/126/126509.png">
+                781561801
+            </p>
+
+            <p>
+                <img class="icon" src="https://cdn-icons-png.flaticon.com/512/542/542689.png">
+                m27.alamoudi@gmail.com
+            </p>
+
+            <p>
+                <img class="icon" src="https://cdn-icons-png.flaticon.com/512/535/535239.png">
+                حضرموت — المكلا
+            </p>
+
+            <p>
+                <img class="icon" src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+                <a href="https://www.linkedin.com/in/alamoudi-alamoudi-36740139b" target="_blank">
+                    alamoudi
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <h2 class="section">نبذة مختصرة</h2>
+    <p>
+        طالب جامعي مغترب في المكلا مهتم في الشبكات والويب  والتقنية بشكل عام 
+    </p>
+
+    <h2 class="section">التعليم</h2>
+    <p><strong>جامعة العرب  / كلية الهندسة وتقنية المعلومات </strong> </p>
+    <p>التخصص / تقنية المعلومات </p>
+
+    <h2 class="section">المهارات</h2>
+    <div class="tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript </span>
+        <span>analysis</span>
+        <span>Networks</span>
+    </div>
+
+    <h2 class="section">المشاريع</h2>
+    <ul>
+        <li><strong>صفحة ويب شخصية</strong> — تصميم واجهة باستخدام HTML + CSS.</li>
+        <li><strong>تصميم واجهات ويب</strong> — تصميم واجهات لموقع برق لتوصيل الطلبات</li>
+    </ul>
+
+    <h2 class="section">الدورات</h2>
+    <ul>
+        <li>دورة الذكاء الاصطناعي التوليدي: مدخل تفاعلي لطلاب الجامعات</li>
+        <li>دورة UI/UX</li>
+    </ul>
+
+    <h2 class="section">اللغات</h2>
+    <p>العربية — ممتاز</p>
+    <p>الإنجليزية — جيد</p>
+
+</div>
+
+</body>
+</html>
